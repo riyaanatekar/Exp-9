@@ -10,18 +10,38 @@ Theory
 NumPy (Numerical Python) is a powerful Python library used for numerical and mathematical computations. 
 It provides support for large multi-dimensional arrays and matrices along with a collection of mathematical functions to operate on them.
 
-1.Arrays are created using:
+.Arrays are created using:
 np.array() for 1D and 2D arrays.
 
-2.Array properties studied:
-ndim → Gives number of dimensions.
-shape → Gives size of array.
-dtype → Gives data type of elements.
-Built-in NumPy functions used:
-np.zeros((2,3)) → Creates array filled with zeros.
-np.eye(3) → Creates identity matrix.
-np.arange(start, stop, step) → Generates numbers in range.
-np.linspace(start, stop, num) → Generates evenly spaced values.
+Types of arrays:
+1D Array – One dimensional list of elements.
+2D Array – Matrix with rows and columns.
+3D Array – Multiple matrices stacked together.
+
+Array Attributes
+NumPy arrays have several important attributes:
+ndim – Returns number of dimensions of the array.
+shape – Returns the size of array in each dimension.
+size – Total number of elements in the array.
+dtype – Data type of elements stored in the array.
+
+Array Creation Functions
+NumPy provides many built-in functions to create arrays easily.
+Some commonly used functions are:
+np.zeros()
+Creates an array filled with zeros.
+
+np.ones()
+Creates an array filled with ones.
+
+np.eye()
+Creates an identity matrix where diagonal elements are 1.
+
+np.arange()
+Generates values within a given range.
+
+np.linspace()
+Generates evenly spaced numbers between two values.
 
 3.Statistical operations:
 np.mean() → Mean of elements
